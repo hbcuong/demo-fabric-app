@@ -1,0 +1,9 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Date'[Year],
+    'Date'[Monthkey],
+    'Date'[Month]__FILTERS__,
+    "Revenue", [Revenue],
+    "Profit", [Profit]
+)
+ORDER BY 'Date'[Year], 'Date'[Monthkey]

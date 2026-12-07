@@ -1,0 +1,7 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Product'[Category]__FILTERS__,
+    "Revenue", [Revenue],
+    "Profit", [Profit]
+)
+ORDER BY [Revenue] DESC

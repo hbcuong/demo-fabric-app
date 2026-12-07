@@ -1,0 +1,13 @@
+EVALUATE
+CALCULATETABLE(
+    ROW(
+        "Revenue", [Revenue],
+        "Profit", [Profit],
+        "Margin", [Profit Margin],
+        "Orders", [Orders],
+        "PY Revenue", [PY Revenue],
+        "PY Profit", CALCULATE([Profit], SAMEPERIODLASTYEAR('Date'[Date])),
+        "PY Margin", CALCULATE([Profit Margin], SAMEPERIODLASTYEAR('Date'[Date])),
+        "PY Orders", CALCULATE([Orders], SAMEPERIODLASTYEAR('Date'[Date]))
+    )__FILTERS__
+)

@@ -1,0 +1,3 @@
+EVALUATE
+SUMMARIZECOLUMNS('Region'[Country])
+ORDER BY 'Region'[Country]

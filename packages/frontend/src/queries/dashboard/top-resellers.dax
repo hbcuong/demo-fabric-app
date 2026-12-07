@@ -1,0 +1,13 @@
+EVALUATE
+TOPN(
+    20,
+    SUMMARIZECOLUMNS(
+        'Reseller'[Reseller]__FILTERS__,
+        "Revenue", [Revenue],
+        "Profit", [Profit],
+        "Margin", [Profit Margin],
+        "Orders", [Orders]
+    ),
+    [Revenue], DESC
+)
+ORDER BY [Revenue] DESC

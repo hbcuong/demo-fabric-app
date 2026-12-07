@@ -1,0 +1,120 @@
+- main [ref=e5]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - heading "Doanh số kênh đại lý" [level=1] [ref=e8]
+      - paragraph [ref=e9]: "Nguồn: mô hình ngữ nghĩa Power BI (connector resellersalesmodel)"
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - text: Năm
+        - combobox "Năm" [ref=e12]:
+          - option "Tất cả" [selected]
+      - generic [ref=e13]:
+        - text: Khu vực
+        - combobox "Khu vực" [ref=e14]:
+          - option "Tất cả" [selected]
+      - generic [ref=e15]:
+        - text: Nhóm sản phẩm
+        - combobox "Nhóm sản phẩm" [ref=e16]:
+          - option "Tất cả" [selected]
+  - region "Chỉ số chính" [ref=e17]:
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]: Doanh thu
+        - generic [ref=e31]: —
+        - generic [ref=e32]: Chọn một năm để so sánh
+      - generic [ref=e33]:
+        - generic [ref=e34]: Lợi nhuận
+        - generic [ref=e35]: —
+        - generic [ref=e36]: Chọn một năm để so sánh
+      - generic [ref=e37]:
+        - generic [ref=e38]: Biên lợi nhuận
+        - generic [ref=e39]: —
+        - generic [ref=e40]: Chọn một năm để so sánh
+      - generic [ref=e41]:
+        - generic [ref=e42]: Số đơn
+        - generic [ref=e43]: —
+        - generic [ref=e44]: Chọn một năm để so sánh
+  - generic [ref=e19]:
+    - region "Doanh thu theo tháng" [ref=e46]:
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - heading "Doanh thu theo tháng" [level=4] [ref=e50]
+          - toolbar "Visual actions":
+            - generic:
+              - button "Copy"
+              - generic:
+                - button "More actions"
+        - group "Visual" [ref=e54]:
+          - generic "Vega visualization" [ref=e56]:
+            - img [ref=e57]:
+              - generic [ref=e62]:
+                - generic "X-axis titled 'Tháng' for a discrete scale with 0 values:" [ref=e65]: Tháng
+                - generic "Y-axis titled 'Revenue' for a linear scale with values from 0.000000 to 0.000000" [ref=e68]:
+                  - generic [ref=e70]:
+                    - generic: "0"
+                    - generic: Revenue
+    - region "Doanh thu theo khu vực" [ref=e75]:
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - heading "Doanh thu theo khu vực" [level=4] [ref=e79]
+          - toolbar "Visual actions":
+            - generic:
+              - button "Copy"
+              - generic:
+                - button "More actions"
+        - group "Visual" [ref=e83]:
+          - generic "Vega visualization" [ref=e85]:
+            - img [ref=e86]:
+              - generic [ref=e91]:
+                - generic "X-axis titled 'Revenue' for a linear scale with values from 0.000000 to 0.000000" [ref=e94]:
+                  - generic [ref=e96]:
+                    - generic: "0"
+                    - generic: Revenue
+                - generic "Y-axis titled 'Country' for a discrete scale with 0 values:" [ref=e97]: Country
+    - region "Doanh thu theo nhóm sản phẩm" [ref=e104]:
+      - generic [ref=e105]:
+        - generic [ref=e106]:
+          - heading "Doanh thu theo nhóm sản phẩm" [level=4] [ref=e108]
+          - toolbar "Visual actions":
+            - generic:
+              - button "Copy"
+              - generic:
+                - button "More actions"
+        - group "Visual" [ref=e112]:
+          - generic "Vega visualization" [ref=e114]:
+            - img [ref=e115]:
+              - generic [ref=e120]:
+                - generic "X-axis titled 'Revenue' for a linear scale with values from 0.000000 to 0.000000" [ref=e123]:
+                  - generic [ref=e125]:
+                    - generic: "0"
+                    - generic: Revenue
+                - generic "Y-axis titled 'Category' for a discrete scale with 0 values:" [ref=e126]: Category
+  - generic [ref=e25]:
+    - region "Top 20 đại lý" [ref=e134]:
+      - generic [ref=e135]:
+        - generic [ref=e136]:
+          - heading "Top 20 đại lý" [level=4] [ref=e138]
+          - toolbar "Visual actions":
+            - generic:
+              - button "Copy"
+        - generic [ref=e141]:
+          - generic:
+            - generic:
+              - grid:
+                - rowgroup:
+                  - row
+                - rowgroup
+    - region "Top 20 sản phẩm" [ref=e147]:
+      - generic [ref=e148]:
+        - generic [ref=e149]:
+          - heading "Top 20 sản phẩm" [level=4] [ref=e151]
+          - toolbar "Visual actions":
+            - generic:
+              - button "Copy"
+        - generic [ref=e154]:
+          - generic:
+            - generic:
+              - grid:
+                - rowgroup:
+                  - row
+                - rowgroup

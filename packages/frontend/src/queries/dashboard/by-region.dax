@@ -1,0 +1,7 @@
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Region'[Country]__FILTERS__,
+    "Revenue", [Revenue],
+    "Profit", [Profit]
+)
+ORDER BY [Revenue] DESC

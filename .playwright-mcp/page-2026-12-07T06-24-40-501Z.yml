@@ -1,0 +1,27 @@
+- main [ref=f2e3]:
+  - generic [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - heading "Doanh số kênh đại lý" [level=1] [ref=f2e6]
+      - paragraph [ref=f2e7]: "Nguồn: mô hình ngữ nghĩa Power BI (connector resellersalesmodel)"
+    - generic [ref=f2e8]:
+      - generic [ref=f2e9]:
+        - text: Năm
+        - combobox "Năm" [disabled] [ref=f2e10]:
+          - option "Tất cả" [selected]
+      - generic [ref=f2e11]:
+        - text: Khu vực
+        - combobox "Khu vực" [disabled] [ref=f2e12]:
+          - option "Tất cả" [selected]
+      - generic [ref=f2e13]:
+        - text: Nhóm sản phẩm
+        - combobox "Nhóm sản phẩm" [disabled] [ref=f2e14]:
+          - option "Tất cả" [selected]
+  - region "Chỉ số chính" [ref=f2e15]:
+    - status "Đang tải" [ref=f2e16]
+  - generic [ref=f2e17]:
+    - status "Đang tải" [ref=f2e19]
+    - status "Đang tải" [ref=f2e21]
+    - status "Đang tải" [ref=f2e22]
+  - generic [ref=f2e23]:
+    - status "Đang tải" [ref=f2e24]
+    - status "Đang tải" [ref=f2e25]

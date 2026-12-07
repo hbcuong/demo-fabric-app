@@ -1,0 +1,3 @@
+EVALUATE
+SUMMARIZECOLUMNS('Product'[Category])
+ORDER BY 'Product'[Category]
