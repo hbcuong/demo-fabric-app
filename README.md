@@ -8,7 +8,7 @@ Capabilities such as Power BI analytics and trusted server-side functions are ad
 
 ## Workspace layout
 
-The application is an npm workspace with one control root and three base packages:
+The application is an npm workspace with one control root and three base package :
 
 ```text
 .
